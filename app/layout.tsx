@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Heebo } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import AiAssistantLazy from "@/app/components/ai-assistant/ai-assistant-lazy";
 import SiteAtmosphereGate from "@/app/components/site-atmosphere-gate";
 import { HOME_ATMOSPHERE_BASE } from "@/app/components/home-page-atmosphere";
@@ -10,6 +11,14 @@ const heebo = Heebo({
   subsets: ["hebrew", "latin"],
   weight: ["300", "400", "500", "600", "700", "800"],
 });
+
+const GA_MEASUREMENT_ID = "G-JS0HFHG3NV";
+
+// Measure only the live site: Vercel sets VERCEL_ENV to "production" for
+// production deployments, and to "preview"/"development" (or nothing) elsewhere.
+// Page views on client-side navigation come from GA4 enhanced measurement
+// ("page changes based on browser history events"), so no manual page_view here.
+const isLiveSite = process.env.VERCEL_ENV === "production";
 
 export const metadata: Metadata = {
   title: "בשביל הלב | מדריך טיולים למשפחות",
@@ -42,6 +51,7 @@ export default function RootLayout({
         <div className="relative z-10 flex min-h-screen flex-1 flex-col">{children}</div>
         <AiAssistantLazy />
       </body>
+      {isLiveSite && <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />}
     </html>
   );
 }
