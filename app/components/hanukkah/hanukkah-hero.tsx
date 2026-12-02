@@ -70,6 +70,39 @@ export default function HanukkahHero() {
             </p>
           </div>
 
+          <aside
+            aria-labelledby="hanukkah-weather-notice-title"
+            className="mt-7 w-full rounded-2xl border border-[#1f3b2d]/25 bg-[#fdf6e4] p-5 text-right shadow-[0_12px_32px_-26px_rgba(31,59,45,0.45)] dark:border-emerald-800/60 dark:bg-stone-800/60 sm:p-6"
+          >
+            <h2
+              id="hanukkah-weather-notice-title"
+              className="flex items-center gap-2.5 text-lg font-bold text-[#1f3b2d] dark:text-emerald-100 sm:text-xl"
+            >
+              <span
+                className="inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-[#1f3b2d]/20 bg-white/80 text-xl leading-none dark:border-emerald-800/60 dark:bg-stone-900"
+                aria-hidden="true"
+              >
+                ☔
+              </span>
+              שימו לב לפני שיוצאים
+            </h2>
+            <div className="mt-3 space-y-3 text-base leading-relaxed text-stone-700 dark:text-stone-300 sm:text-lg">
+              <p>
+                בגלל מזג האוויר החורפי, מומלץ לבדוק לפני היציאה את שעות הפעילות
+                המעודכנות, אם הפעילות מתקיימת כמתוכנן ומה מצב הדרכים. אם שבילי
+                העפר בוציים, עדיף לשמור את טיול השטח ליום אחר.
+              </p>
+              <p>
+                ברוב האזורים שמופיעים בהמלצות ה־4×4 אפשר ליהנות מהנוף גם בנסיעה
+                בכבישים סלולים באזור. את מסלול השטח בבתרונות רוחמה כדאי לשמור
+                ליום שבו השבילים יבשים.
+              </p>
+              <p className="font-semibold text-[#1f3b2d] dark:text-stone-100">
+                תיהנו, תטיילו בזהירות וחג שמח! 🕎💛
+              </p>
+            </div>
+          </aside>
+
           <div className="mt-7 flex justify-center">
             <a
               href="#activities"
