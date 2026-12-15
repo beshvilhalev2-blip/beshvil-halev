@@ -288,13 +288,13 @@ const rawTrips: Trip[] = [
       },
     },
     location: {
-      lat: 32.58165,
-      lng: 35.58825,
+      lat: 32.6367,
+      lng: 35.1102,
       label: "חניון חרובים נחל השופט",
       wazeUrl:
         "https://waze.com/ul?q=%D7%97%D7%A0%D7%99%D7%94%20%D7%A0%D7%97%D7%9C%20%D7%94%D7%A9%D7%95%D7%A4%D7%98%20%D7%97%D7%A8%D7%95%D7%91%D7%99%D7%9D&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=32.58165%2C35.58825",
+        "https://www.google.com/maps/search/?api=1&query=32.6367%2C35.1102",
     },
     seoTitle:
       "נחל השופט - אחד המסלולים המשפחתיים היפים בישראל | בשביל הלב",
@@ -306,7 +306,7 @@ const rawTrips: Trip[] = [
     wazeUrl:
       "https://waze.com/ul?q=%D7%97%D7%A0%D7%99%D7%94%20%D7%A0%D7%97%D7%9C%20%D7%94%D7%A9%D7%95%D7%A4%D7%98%20%D7%97%D7%A8%D7%95%D7%91%D7%99%D7%9D&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=32.58165%2C35.58825",
+      "https://www.google.com/maps/search/?api=1&query=32.6367%2C35.1102",
     about: [
       "אם הייתי צריכה לבחור מסלול אחד שמתאים כמעט לכל משפחה בישראל - כנראה שזה היה נחל השופט.",
       "זה אחד המסלולים היפים, הנגישים והנעימים ביותר בארץ.",
@@ -901,8 +901,8 @@ const rawTrips: Trip[] = [
       },
     },
     location: {
-      lat: 32.683,
-      lng: 35.289,
+      lat: 32.4791,
+      lng: 35.4559,
       label: "עין מודע",
       wazeUrl:
         "https://waze.com/ul?q=%D7%A2%D7%99%D7%9F%20%D7%9E%D7%95%D7%93%D7%A2&navigate=yes",
@@ -1338,12 +1338,12 @@ const rawTrips: Trip[] = [
       },
     },
     location: {
-      lat: 33.277194,
-      lng: 35.775833,
+      lat: 33.3062,
+      lng: 35.771,
       label: "אתר החרמון",
-      wazeUrl: "https://waze.com/ul?ll=33.277194,35.775833&navigate=yes",
+      wazeUrl: "https://waze.com/ul?ll=33.3062,35.771&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=33.277194%2C35.775833",
+        "https://www.google.com/maps/search/?api=1&query=33.3062%2C35.771",
     },
     seoTitle:
       "הר החרמון - לגעת בשלג, לנשום אוויר הרים ולראות את ישראל מזווית אחרת | בשביל הלב",
@@ -1352,9 +1352,9 @@ const rawTrips: Trip[] = [
     heroImage: "/images/places/north/חרמון/hero.jpeg",
     heroImageLabel: "תמונת רקע - הר החרמון",
     heroBackgroundImage: `linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(28, 25, 23, 0.7) 100%), url("/images/places/north/חרמון/hero.jpeg")`,
-    wazeUrl: "https://waze.com/ul?ll=33.277194,35.775833&navigate=yes",
+    wazeUrl: "https://waze.com/ul?ll=33.3062,35.771&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=33.277194%2C35.775833",
+      "https://www.google.com/maps/search/?api=1&query=33.3062%2C35.771",
     about: [
       "יש מקומות שמרגישים כאילו קפצתם לרגע למדינה אחרת.",
       "הר החרמון הוא בדיוק כזה.",
@@ -1505,12 +1505,12 @@ const rawTrips: Trip[] = [
       },
     },
     location: {
-      lat: 33.054722,
-      lng: 35.588333,
+      lat: 33.1032,
+      lng: 35.6077,
       label: "אגמון החולה",
-      wazeUrl: "https://waze.com/ul?ll=33.054722,35.588333&navigate=yes",
+      wazeUrl: "https://waze.com/ul?q=%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%94%D7%97%D7%95%D7%9C%D7%94&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=33.054722%2C35.588333",
+        "https://www.google.com/maps/search/?api=1&query=33.1032%2C35.6077",
     },
     seoTitle:
       "אגמון החולה - טבע פראי, אלפי ציפורים ואחת החוויות היפות בישראל | בשביל הלב",
@@ -1519,9 +1519,9 @@ const rawTrips: Trip[] = [
     heroImage: "/images/places/north/אגמון החולה/hero.jpeg",
     heroImageLabel: "תמונת רקע - אגמון החולה",
     heroBackgroundImage: `linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(28, 25, 23, 0.7) 100%), url("/images/places/north/אגמון החולה/hero.jpeg")`,
-    wazeUrl: "https://waze.com/ul?ll=33.054722,35.588333&navigate=yes",
+    wazeUrl: "https://waze.com/ul?q=%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%94%D7%97%D7%95%D7%9C%D7%94&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=33.054722%2C35.588333",
+      "https://www.google.com/maps/search/?api=1&query=33.1032%2C35.6077",
     about: [
       "יש מקומות שבהם הטבע הוא לא רק הנוף - הוא כל הסיפור.",
       "אגמון החולה הוא אחד מהם.",
@@ -2793,13 +2793,13 @@ const rawTrips: Trip[] = [
       },
     },
     location: {
-      lat: 32.457028,
-      lng: 35.456389,
+      lat: 32.5487,
+      lng: 35.3592,
       label: "חורשת גדעון - בריכת גדעונה",
       wazeUrl:
         "https://waze.com/ul?q=%D7%91%D7%A8%D7%99%D7%9B%D7%AA%20%D7%92%D7%93%D7%A2%D7%95%D7%A0%D7%94&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=32.457028%2C35.456389",
+        "https://www.google.com/maps/search/?api=1&query=32.5487%2C35.3592",
     },
     seoTitle:
       "חורשת גדעונה - עצירת מים קסומה בדרך לצפון | בשביל הלב",
@@ -2811,7 +2811,7 @@ const rawTrips: Trip[] = [
     wazeUrl:
       "https://waze.com/ul?q=%D7%91%D7%A8%D7%99%D7%9B%D7%AA%20%D7%92%D7%93%D7%A2%D7%95%D7%A0%D7%94&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=32.457028%2C35.456389",
+      "https://www.google.com/maps/search/?api=1&query=32.5487%2C35.3592",
     about: [
       "יש מקומות שלא חייבים לבלות בהם יום שלם כדי ליהנות מהם.",
       "חורשת גדעונה היא בדיוק מקום כזה.",
@@ -3116,13 +3116,13 @@ const rawTrips: Trip[] = [
       },
     },
     location: {
-      lat: 32.443056,
-      lng: 35.394722,
+      lat: 32.5481,
+      lng: 35.3493,
       label: "גן לאומי מעיין חרוד",
       wazeUrl:
         "https://waze.com/ul?q=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%9E%D7%A2%D7%99%D7%99%D7%9F%20%D7%97%D7%A8%D7%95%D7%93&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=32.443056%2C35.394722",
+        "https://www.google.com/maps/search/?api=1&query=32.5481%2C35.3493",
     },
     seoTitle: "עין חרוד - מעיין מושלם למשפחות עם ילדים | בשביל הלב",
     metaDescription:
@@ -3133,7 +3133,7 @@ const rawTrips: Trip[] = [
     wazeUrl:
       "https://waze.com/ul?q=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%9E%D7%A2%D7%99%D7%99%D7%9F%20%D7%97%D7%A8%D7%95%D7%93&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=32.443056%2C35.394722",
+      "https://www.google.com/maps/search/?api=1&query=32.5481%2C35.3493",
     highlights: [
       "משפחות עם ילדים קטנים.",
       "מי שמחפש יום מים רגוע.",
@@ -3285,13 +3285,13 @@ const rawTrips: Trip[] = [
       },
     },
     location: {
-      lat: 32.445833,
-      lng: 35.523611,
+      lat: 32.4956,
+      lng: 35.5296,
       label: "גני חוגה",
       wazeUrl:
         "https://waze.com/ul?q=%D7%92%D7%A0%D7%99%20%D7%97%D7%95%D7%92%D7%94&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=32.445833%2C35.523611",
+        "https://www.google.com/maps/search/?api=1&query=32.4956%2C35.5296",
     },
     seoTitle:
       "גני חוגה - פארק מים טבעי למשפחות בעמק המעיינות | בשביל הלב",
@@ -3303,7 +3303,7 @@ const rawTrips: Trip[] = [
     wazeUrl:
       "https://waze.com/ul?q=%D7%92%D7%A0%D7%99%20%D7%97%D7%95%D7%92%D7%94&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=32.445833%2C35.523611",
+      "https://www.google.com/maps/search/?api=1&query=32.4956%2C35.5296",
     highlights: [
       "משפחות עם ילדים.",
       "מי שמחפש יום מים רגוע.",

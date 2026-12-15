@@ -1766,13 +1766,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 32.4086,
-      lng: 34.9175,
+      lat: 32.7083,
+      lng: 34.9409,
       label: "חוף עתלית",
       wazeUrl:
         "https://waze.com/ul?q=%D7%97%D7%95%D7%A3%20%D7%A2%D7%AA%D7%9C%D7%99%D7%AA&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=32.4086%2C34.9175",
+        "https://www.google.com/maps/search/?api=1&query=32.7083%2C34.9409",
     },
     seoTitle: "חוף עתלית - לגונה טבעית עם מים צלולים | בשביל הלב",
     metaDescription:
@@ -1783,7 +1783,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%97%D7%95%D7%A3%20%D7%A2%D7%AA%D7%9C%D7%99%D7%AA&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=32.4086%2C34.9175",
+      "https://www.google.com/maps/search/?api=1&query=32.7083%2C34.9409",
     highlights: [
       "משפחות עם ילדים",
       "זוגות",
@@ -4671,13 +4671,13 @@ linear-gradient(160deg, rgba(180, 83, 9, 0.75) 0%, rgba(217, 119, 6, 0.55) 50%, 
       },
     },
     location: {
-      lat: 31.769,
-      lng: 35.515,
+      lat: 31.7043,
+      lng: 35.4607,
       label: "שמורת עיינות צוקים (עין פשחה)",
       wazeUrl:
         "https://waze.com/ul?q=%D7%A9%D7%9E%D7%95%D7%A8%D7%AA%20%D7%A2%D7%99%D7%99%D7%A0%D7%95%D7%AA%20%D7%A6%D7%95%D7%A7%D7%99%D7%9D%20(%D7%A2%D7%99%D7%9F%20%D7%A4%D7%A9%D7%97%D7%94)&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=31.769%2C35.515",
+        "https://www.google.com/maps/search/?api=1&query=31.7043%2C35.4607",
     },
     seoTitle: "עיינות צוקים - שמורת הטבע הנמוכה בעולם | בשביל הלב",
     metaDescription:
@@ -4688,7 +4688,7 @@ linear-gradient(160deg, rgba(180, 83, 9, 0.75) 0%, rgba(217, 119, 6, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%A9%D7%9E%D7%95%D7%A8%D7%AA%20%D7%A2%D7%99%D7%99%D7%A0%D7%95%D7%AA%20%D7%A6%D7%95%D7%A7%D7%99%D7%9D%20(%D7%A2%D7%99%D7%9F%20%D7%A4%D7%A9%D7%97%D7%94)&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=31.769%2C35.515",
+      "https://www.google.com/maps/search/?api=1&query=31.7043%2C35.4607",
     highlights: [
       "משפחות עם ילדים",
       "בריכות מים",
@@ -5109,13 +5109,13 @@ linear-gradient(160deg, rgba(180, 83, 9, 0.75) 0%, rgba(217, 119, 6, 0.55) 50%, 
       },
     },
     location: {
-      lat: 32.095,
-      lng: 34.885,
+      lat: 32.1257,
+      lng: 34.8952,
       label: "המפל הנסתר - נחל הירקון",
       wazeUrl:
         "https://waze.com/ul?q=%D7%94%D7%9E%D7%A4%D7%9C%20%D7%94%D7%A0%D7%A1%D7%AA%D7%A8%20%D7%99%D7%A8%D7%A7%D7%95%D7%9F&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=32.095%2C34.885",
+        "https://www.google.com/maps/search/?api=1&query=32.1257%2C34.8952",
     },
     seoTitle: "המפל הנסתר - טיול משפחתי על נחל הירקון | בשביל הלב",
     metaDescription:
@@ -5126,7 +5126,7 @@ linear-gradient(160deg, rgba(180, 83, 9, 0.75) 0%, rgba(217, 119, 6, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%94%D7%9E%D7%A4%D7%9C%20%D7%94%D7%A0%D7%A1%D7%AA%D7%A8%20%D7%99%D7%A8%D7%A7%D7%95%D7%9F&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=32.095%2C34.885",
+      "https://www.google.com/maps/search/?api=1&query=32.1257%2C34.8952",
     highlights: [
       "משפחות עם ילדים",
       "מפל",
@@ -7094,13 +7094,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 31.756,
-      lng: 34.889,
+      lat: 31.8051,
+      lng: 34.9022,
       label: "מושב טל שחר",
       wazeUrl:
         "https://waze.com/ul?q=%D7%98%D7%9C%20%D7%A9%D7%97%D7%A8&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=31.756%2C34.889",
+        "https://www.google.com/maps/search/?api=1&query=31.8051%2C34.9022",
     },
     seoTitle: "טל שחר - מושב וטיול משפחתי בשפלה | בשביל הלב",
     metaDescription:
@@ -7111,7 +7111,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%98%D7%9C%20%D7%A9%D7%97%D7%A8&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=31.756%2C34.889",
+      "https://www.google.com/maps/search/?api=1&query=31.8051%2C34.9022",
     highlights: [
       "משפחות עם ילדים",
       "כפר ושדות",
@@ -7259,13 +7259,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 31.758,
-      lng: 34.891,
+      lat: 31.8072,
+      lng: 34.9057,
       label: "עיזה פזיזה - טל שחר",
       wazeUrl:
         "https://waze.com/ul?q=%D7%A2%D7%99%D7%96%D7%94%20%D7%A4%D7%96%D7%99%D7%96%D7%94&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=31.758%2C34.891",
+        "https://www.google.com/maps/search/?api=1&query=31.8072%2C34.9057",
     },
     seoTitle: "עיזה פזיזה - משק עיזים וחוויה משפחתית | בשביל הלב",
     metaDescription:
@@ -7276,7 +7276,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%A2%D7%99%D7%96%D7%94%20%D7%A4%D7%96%D7%99%D7%96%D7%94&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=31.758%2C34.891",
+      "https://www.google.com/maps/search/?api=1&query=31.8072%2C34.9057",
     highlights: [
       "משפחות עם ילדים",
       "חקלאות",
@@ -7868,13 +7868,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 32.0192,
-      lng: 34.7794,
+      lat: 32.0034,
+      lng: 34.7982,
       label: "מוזיאון הילדים חולון",
       wazeUrl:
         "https://waze.com/ul?q=%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F%20%D7%94%D7%99%D7%9C%D7%93%D7%99%D7%9D%20%D7%97%D7%95%D7%9C%D7%95%D7%9F&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=32.0192%2C34.7794",
+        "https://www.google.com/maps/search/?api=1&query=32.0034%2C34.7982",
     },
     seoTitle: "מוזיאון הילדים חולון - חוויה משפחתית מודרכת | בשביל הלב",
     metaDescription:
@@ -7885,7 +7885,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%9E%D7%95%D7%96%D7%99%D7%90%D7%95%D7%9F%20%D7%94%D7%99%D7%9C%D7%93%D7%99%D7%9D%20%D7%97%D7%95%D7%9C%D7%95%D7%9F&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=32.0192%2C34.7794",
+      "https://www.google.com/maps/search/?api=1&query=32.0034%2C34.7982",
     highlights: [
       "משפחות עם ילדים",
       "גיל הרך",
@@ -8031,13 +8031,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 31.7942,
-      lng: 35.0889,
+      lat: 31.7995,
+      lng: 35.1264,
       label: "גן לאומי עין חמד",
       wazeUrl:
         "https://waze.com/ul?q=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%A2%D7%99%D7%9F%20%D7%97%D7%9E%D7%93&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=31.7942%2C35.0889",
+        "https://www.google.com/maps/search/?api=1&query=31.7995%2C35.1264",
     },
     seoTitle:
       "עין חמד - גן לאומי עם פיקניק ומסלול משפחתי בדרך לירושלים | בשביל הלב",
@@ -8049,7 +8049,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%92%D7%9F%20%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%A2%D7%99%D7%9F%20%D7%97%D7%9E%D7%93&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=31.7942%2C35.0889",
+      "https://www.google.com/maps/search/?api=1&query=31.7995%2C35.1264",
     highlights: [
       "משפחות עם ילדים",
       "עצירה בדרך",
@@ -8341,13 +8341,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 31.7167,
-      lng: 34.7833,
+      lat: 31.6889,
+      lng: 34.928,
       label: "פארק בריטניה",
       wazeUrl:
         "https://waze.com/ul?q=%D7%A4%D7%90%D7%A8%D7%A7%20%D7%91%D7%A8%D7%99%D7%98%D7%A0%D7%99%D7%94&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=31.7167%2C34.7833",
+        "https://www.google.com/maps/search/?api=1&query=31.6889%2C34.928",
     },
     seoTitle: "פארק בריטניה - יער וטיול משפחתי בשפלה | בשביל הלב",
     metaDescription:
@@ -8359,7 +8359,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%A4%D7%90%D7%A8%D7%A7%20%D7%91%D7%A8%D7%99%D7%98%D7%A0%D7%99%D7%94&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=31.7167%2C34.7833",
+      "https://www.google.com/maps/search/?api=1&query=31.6889%2C34.928",
     highlights: [
       "משפחות עם ילדים",
       "פיקניק",
@@ -8965,13 +8965,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 31.756,
-      lng: 34.889,
+      lat: 31.8051,
+      lng: 34.9022,
       label: "גבעת הרקפות - טל שחר",
       wazeUrl:
         "https://waze.com/ul?q=%D7%92%D7%91%D7%A2%D7%AA%20%D7%94%D7%A8%D7%A7%D7%A4%D7%95%D7%AA&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=31.756%2C34.889",
+        "https://www.google.com/maps/search/?api=1&query=31.8051%2C34.9022",
     },
     seoTitle: "גבעת הרקפות - פריחת רקפים ליד טל שחר | בשביל הלב",
     metaDescription:
@@ -8982,7 +8982,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%92%D7%91%D7%A2%D7%AA%20%D7%94%D7%A8%D7%A7%D7%A4%D7%95%D7%AA&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=31.756%2C34.889",
+      "https://www.google.com/maps/search/?api=1&query=31.8051%2C34.9022",
     highlights: [
       "משפחות עם ילדים",
       "פריחה עונתית",
@@ -9733,13 +9733,13 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
       },
     },
     location: {
-      lat: 31.2447,
-      lng: 34.7817,
+      lat: 31.2609,
+      lng: 34.7465,
       label: "מדבריום - מורטון מנדל 1, באר שבע",
       wazeUrl:
         "https://waze.com/ul?q=%D7%9E%D7%93%D7%91%D7%A8%D7%99%D7%95%D7%9D%20%D7%91%D7%90%D7%A8%20%D7%A9%D7%91%D7%A2&navigate=yes",
       googleMapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=31.2447%2C34.7817",
+        "https://www.google.com/maps/search/?api=1&query=31.2609%2C34.7465",
     },
     seoTitle: "מדבריום - פארק חיות מדברי בבאר שבע, טיול משפחתי | בשביל הלב",
     metaDescription:
@@ -9750,7 +9750,7 @@ linear-gradient(160deg, rgba(6, 78, 59, 0.75) 0%, rgba(15, 118, 110, 0.55) 50%, 
     wazeUrl:
       "https://waze.com/ul?q=%D7%9E%D7%93%D7%91%D7%A8%D7%99%D7%95%D7%9D%20%D7%91%D7%90%D7%A8%20%D7%A9%D7%91%D7%A2&navigate=yes",
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=31.2447%2C34.7817",
+      "https://www.google.com/maps/search/?api=1&query=31.2609%2C34.7465",
     highlights: [
       "משפחות עם ילדים",
       "חובבי חיות",
