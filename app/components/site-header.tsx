@@ -24,6 +24,7 @@ const SOLID_HEADER_PATHS = new Set([
   "/search",
   "/gear",
   "/want-to-travel",
+  "/trip-planner",
 ]);
 
 function isNavItemActive(href: string, pathname: string): boolean {
