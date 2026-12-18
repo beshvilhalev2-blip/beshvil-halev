@@ -43,6 +43,7 @@ export default function FoodPanel({ trip }: { trip: PlannerTrip }) {
   return (
     <div className="grid items-start gap-5 lg:grid-cols-[1fr_340px]">
       <div className="space-y-4">
+        <section className={`${cardClass} flex flex-wrap items-center justify-between gap-3`}><div><h2 className="font-bold text-stone-900 dark:text-stone-50">מה מבשלים בטיול?</h2><p className="text-sm text-stone-600 dark:text-stone-400">רעיונות למשפחה, פיקניקים ומתכונים קלים.</p></div><Link href="/cooking" className="min-h-11 rounded-xl bg-emerald-900 px-4 py-3 text-sm font-semibold text-white">למתכונים בשטח</Link></section>
         {trip.days.map((day, index) => (
           <section key={day.id} className={cardClass}>
             <h2 className="mb-3 text-lg font-bold text-stone-900 dark:text-stone-50">

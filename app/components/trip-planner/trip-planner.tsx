@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import BudgetPanel from "@/app/components/trip-planner/budget-panel";
 import DaysPanel from "@/app/components/trip-planner/days-panel";
@@ -79,7 +80,9 @@ export default function TripPlanner({ places: sitePlaces }: { places: PlannerPla
 
   const copyLink = async () => {
     if (!trip) return;
-    const hash = await encodeTrip({ trip, places: state.customPlaces, saved: savedPlaces.map((place) => place.id) });
+    const tripPlaceIds = new Set(trip.days.flatMap((day) => day.stops.map((stop) => stop.placeId)));
+    if (!window.confirm("הקישור כולל את פרטי הטיול, הארוחות, התקציב וההערות שהזנתם. לשתף רק עם מי שאתם סומכים עליו. להמשיך?")) return;
+    const hash = await encodeTrip({ trip, places: state.customPlaces.filter((place) => tripPlaceIds.has(place.id)), saved: savedPlaces.filter((place) => tripPlaceIds.has(place.id)).map((place) => place.id) });
     const link = `${window.location.origin}${window.location.pathname}${hash}`;
     try {
       await navigator.clipboard.writeText(link);
@@ -108,7 +111,7 @@ export default function TripPlanner({ places: sitePlaces }: { places: PlannerPla
     setForm(null);
   };
 
-  if (!ready) return <div className="min-h-screen" aria-busy="true" />;
+  if (!ready) return <div className="mx-auto min-h-[50vh] max-w-6xl px-4 pt-28 text-stone-600" aria-busy="true">טוענים את מתכנן הטיולים…</div>;
 
   const currentTab = trip ? tab : "map";
 
@@ -151,6 +154,19 @@ export default function TripPlanner({ places: sitePlaces }: { places: PlannerPla
           </Button>
         </div>
       </header>
+
+      {!trip && !form && !incoming ? (
+        <section className="mb-6 overflow-hidden rounded-3xl border border-emerald-900/10 bg-[#1f3b2d] p-6 text-white sm:p-8">
+          <h2 className="text-2xl font-bold sm:text-3xl">הטיול הבא שלכם מתחיל כאן</h2>
+          <p className="mt-2 max-w-2xl leading-relaxed text-white/85">בלי הרשמה: בוחרים מתי ולאן יוצאים, מסמנים מקומות במפה ובונים תוכנית לפי הקצב והתקציב שלכם.</p>
+          <ol className="my-5 grid gap-3 sm:grid-cols-3">
+            {["מגדירים תאריכים, הרכב ולינה", "בוחרים מקומות ומסדרים ימים", "מתכננים ארוחות, קניות ותקציב"].map((step, index) => <li key={step} className="rounded-2xl border border-white/20 bg-white/10 p-4"><span className="mb-2 block font-bold text-amber-200">שלב {index + 1}</span>{step}</li>)}
+          </ol>
+          <Button variant="primary" className="!bg-white !text-[#1f3b2d]" onClick={() => setForm("new")}>יצירת טיול חדש</Button>
+          <p className="mt-4 text-sm text-white/85">התוכניות נשמרות בדפדפן הזה בלבד. אפשר להעתיק קישור לשיתוף; אין סנכרון בין מכשירים.</p>
+        </section>
+      ) : null}
+      {trip ? <p className="mb-4 text-sm text-stone-600 dark:text-stone-400">הטיול נשמר במכשיר הזה. <Link className="font-semibold underline underline-offset-4" href="/cooking">מתכונים וארוחות לשטח</Link></p> : null}
 
       {message ? (
         <p role="status" className="mb-4 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-950 dark:bg-emerald-950 dark:text-emerald-100">
