@@ -20,14 +20,14 @@ export type MapRoute = { color: string; points: PlannerPoint[] };
 type Props = {
   markers: MapMarker[];
   routes: MapRoute[];
-  base: PlannerPoint | null;
+  lodgings: PlannerPoint[];
   selectedId: string | null;
   /** The view refits only when this key changes, so editing never moves the map. */
   fitKey: string;
   onSelect: (id: string) => void;
 };
 
-export default function PlannerMap({ markers, routes, base, selectedId, fitKey, onSelect }: Props) {
+export default function PlannerMap({ markers, routes, lodgings, selectedId, fitKey, onSelect }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const leafletRef = useRef<typeof import("leaflet") | null>(null);
   const layerRef = useRef<LayerGroup | null>(null);
@@ -97,7 +97,7 @@ export default function PlannerMap({ markers, routes, base, selectedId, fitKey, 
         .on("click", () => selectRef.current(marker.id))
         .addTo(layer);
     }
-    if (base) {
+    for (const base of lodgings) {
       L.marker([base.lat, base.lng], {
         icon: pin("#1c1917", "⌂", 30, false),
         title: `לינה: ${base.name}`,
@@ -114,7 +114,7 @@ export default function PlannerMap({ markers, routes, base, selectedId, fitKey, 
         maxZoom: 12,
       });
     }
-  }, [map, markers, routes, base, selectedId, fitKey]);
+  }, [map, markers, routes, lodgings, selectedId, fitKey]);
 
   return (
     <div

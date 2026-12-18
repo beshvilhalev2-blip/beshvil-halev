@@ -52,7 +52,7 @@ export default function HomeGoldTips() {
           {TIP_PLACEHOLDERS.map((title) => (
             <li key={title}>
               <Link
-                href="#"
+                href={title === "טיפים לבישול בשטח" ? "/cooking" : "#"}
                 className="group flex h-full min-h-[7.5rem] flex-col justify-between rounded-2xl border border-stone-200/70 bg-white/85 p-5 text-right shadow-sm backdrop-blur-[2px] transition-shadow hover:bg-white/95 hover:shadow-md dark:border-stone-700 dark:bg-stone-900/80"
                 aria-label={`${title} - בקרוב`}
               >

@@ -5,14 +5,14 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import SearchAutocomplete from "@/app/components/search-autocomplete";
 import { SocialLinksMobileList, SocialLinksRow } from "@/app/components/social-links";
-import { WANT_TO_TRAVEL_NAV_LABEL } from "@/lib/want-to-travel/labels";
 
 const navItems = [
   { label: "ראשי", href: "/" },
   { label: "המלצות לטיולים", href: "/recommendations" },
-  { label: WANT_TO_TRAVEL_NAV_LABEL, href: "/want-to-travel" },
+  { label: "מתכנן הטיולים", href: "/trip-planner" },
   { label: "אזורים בארץ", href: "/regions" },
   { label: "4x4 למתחילים", href: "/offroad" },
+  { label: "מבשלים בשטח", href: "/cooking" },
   { label: "רשימת ציוד", href: "/gear" },
   { label: "אודות", href: "/about" },
   { label: "צור קשר", href: "/contact" },
@@ -25,6 +25,7 @@ const SOLID_HEADER_PATHS = new Set([
   "/gear",
   "/want-to-travel",
   "/trip-planner",
+  "/cooking",
 ]);
 
 function isNavItemActive(href: string, pathname: string): boolean {
@@ -37,7 +38,7 @@ function isNavItemActive(href: string, pathname: string): boolean {
 
 function desktopNavLinkClass(headerSolid: boolean, isActive: boolean): string {
   const base =
-    "inline-flex rounded-full border px-4 py-2 text-sm font-medium outline-none transition-all duration-300 ease-out focus-visible:ring-2 focus-visible:ring-offset-1";
+    "inline-flex shrink-0 whitespace-nowrap rounded-full border px-2.5 py-2 text-sm 2xl:px-4 font-medium outline-none transition-all duration-300 ease-out focus-visible:ring-2 focus-visible:ring-offset-1";
 
   if (headerSolid) {
     if (isActive) {
@@ -268,10 +269,10 @@ export default function SiteHeader() {
       }`}
     >
       <div ref={searchPanelRef}>
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4 lg:gap-6">
+      <div className="mx-auto flex max-w-[90rem] items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4 lg:gap-6">
         <Link
           href="/"
-          className={`text-xl font-bold tracking-tight transition-colors ${
+          className={`shrink-0 whitespace-nowrap text-xl font-bold tracking-tight transition-colors ${
             headerSolid
               ? "text-stone-900 dark:text-stone-50"
               : "text-white drop-shadow-[0_1px_14px_rgba(0,0,0,0.48)]"
@@ -285,7 +286,7 @@ export default function SiteHeader() {
         </Link>
 
         <nav
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden items-center gap-1 xl:flex"
           aria-label="ניווט ראשי"
         >
           {navItems.map((item) => {
@@ -318,7 +319,7 @@ export default function SiteHeader() {
           />
         </nav>
 
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <HeaderSearchToggle
             scrolled={headerSolid}
             menuOpen={menuOpen}
@@ -375,7 +376,7 @@ export default function SiteHeader() {
 
       <nav
         id="mobile-nav"
-        className={`overflow-hidden border-t transition-all duration-500 lg:hidden ${
+        className={`overflow-hidden border-t transition-all duration-500 xl:hidden ${
           menuOpen ? "max-h-[min(80dvh,640px)] opacity-100" : "max-h-0 opacity-0"
         } ${
           headerSolid

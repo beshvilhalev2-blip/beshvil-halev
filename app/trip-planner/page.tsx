@@ -7,8 +7,7 @@ import { getPlannerPlaces } from "@/lib/trip-planner/places";
 export const metadata: Metadata = {
   title: "מתכננים טיול | בשביל הלב",
   description: "מפת הארץ, לוח ימים, ארוחות ותקציב לטיול המשפחתי הבא.",
-  // Personal tool for now: not linked from the menu and not indexed.
-  robots: { index: false, follow: false },
+  // Public planning tool. Personal trip data is kept locally in each browser.
 };
 
 export default function TripPlannerPage() {

@@ -43,6 +43,8 @@ export type PlannerDay = {
   meals: Record<MealKey, PlannerMeal>;
   rainPlan: string;
   journal: string;
+  /** Where the family sleeps after this day. Missing = the trip's main lodging area. */
+  lodging?: PlannerPoint | null;
 };
 
 export type BudgetKey = "entries" | "fuel" | "food" | "lodging" | "extra";

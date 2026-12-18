@@ -119,7 +119,7 @@ function toPlannerPlace(trip: Trip): PlannerPlace | null {
     image: trip.heroImage,
     summary: trip.subtitle,
     wazeUrl: trip.location.wazeUrl ?? trip.wazeUrl,
-    visitedByDefault: trip.visitedByMilana === true,
+    visitedByDefault: false,
     ...getPrices(trip),
     nationalPark: trip.cost.some((item) => /parks\.org\.il|רשות הטבע והגנים/.test(item.value)),
     minutes: getMinutes(trip),
