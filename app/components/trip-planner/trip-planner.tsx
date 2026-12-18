@@ -9,10 +9,10 @@ import MapPanel from "@/app/components/trip-planner/map-panel";
 import { Button, cardClass, inputClass } from "@/app/components/trip-planner/planner-ui";
 import TodayPanel from "@/app/components/trip-planner/today-panel";
 import TripForm from "@/app/components/trip-planner/trip-form";
-import { newId } from "@/lib/trip-planner/logic";
+import { getDayDate, newId } from "@/lib/trip-planner/logic";
 import { decodeTrip, encodeTrip, SHARE_PREFIX, type SharedTrip } from "@/lib/trip-planner/share";
 import { updatePlanner, usePlannerReady, usePlannerState } from "@/lib/trip-planner/storage";
-import type { PlannerPlace } from "@/lib/trip-planner/types";
+import type { PlannerPlace, PlannerTrip } from "@/lib/trip-planner/types";
 import { getSavedWantToTravelTrips, saveTripToWantToTravel, useSavedTripSlugs } from "@/lib/want-to-travel";
 
 const TABS = [
@@ -23,6 +23,24 @@ const TABS = [
   { id: "today", label: "היום" },
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
+
+/** "18–20 בדצמבר", or "30 בנובמבר – 2 בדצמבר" across months. */
+function formatTripDates(trip: PlannerTrip): string {
+  const start = getDayDate(trip, 0);
+  const end = getDayDate(trip, trip.days.length - 1);
+  const long = (date: Date) => date.toLocaleDateString("he-IL", { day: "numeric", month: "long" });
+  if (trip.days.length === 1) return long(start);
+  if (start.getMonth() === end.getMonth()) return `${start.getDate()}–${long(end)}`;
+  return `${long(start)} – ${long(end)}`;
+}
+
+/** The "Today" tab is only useful while the trip is happening. */
+function isTripRunning(trip: PlannerTrip): boolean {
+  const now = Date.now();
+  const start = getDayDate(trip, 0).getTime() - 12 * 3600_000;
+  const end = getDayDate(trip, trip.days.length - 1).getTime() + 12 * 3600_000;
+  return now >= start && now < end;
+}
 
 export default function TripPlanner({ places: sitePlaces }: { places: PlannerPlace[] }) {
   const ready = usePlannerReady();
@@ -113,7 +131,9 @@ export default function TripPlanner({ places: sitePlaces }: { places: PlannerPla
 
   if (!ready) return <div className="mx-auto min-h-[50vh] max-w-6xl px-4 pt-28 text-stone-600" aria-busy="true">טוענים את מתכנן הטיולים…</div>;
 
-  const currentTab = trip ? tab : "map";
+  const tripRunning = trip ? isTripRunning(trip) : false;
+  const visibleTabs = TABS.filter((item) => item.id !== "today" || tripRunning);
+  const currentTab = trip && visibleTabs.some((item) => item.id === tab) ? tab : "map";
 
   return (
     <div className="mx-auto max-w-6xl px-4 pb-28 pt-24 sm:px-6 sm:pt-28">
@@ -124,7 +144,9 @@ export default function TripPlanner({ places: sitePlaces }: { places: PlannerPla
           </h1>
           <p className="mt-1 text-stone-600 dark:text-stone-400">
             {trip
-              ? `${trip.days.length} ימים${trip.base ? `, ישנים ב${trip.base.name}` : ""}`
+              ? [formatTripDates(trip), trip.days.length === 1 ? "יום אחד" : `${trip.days.length} ימים`, trip.base ? `לינה: ${trip.base.name}` : ""]
+                  .filter(Boolean)
+                  .join(" · ")
               : "כל הארץ על מפה אחת. שומרים מקומות, והכלי מסדר אותם לימים."}
           </p>
         </div>
@@ -211,7 +233,7 @@ export default function TripPlanner({ places: sitePlaces }: { places: PlannerPla
 
       {trip ? (
         <nav aria-label="חלקי התכנון" className="sticky top-16 z-20 mb-5 flex gap-1 rounded-2xl border border-stone-200 bg-white p-1 shadow-sm dark:border-stone-700 dark:bg-stone-900">
-          {TABS.map((item) => (
+          {visibleTabs.map((item) => (
             <button
               key={item.id}
               type="button"

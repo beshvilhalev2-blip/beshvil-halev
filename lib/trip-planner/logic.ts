@@ -37,6 +37,32 @@ export function parseClock(value: string): number {
   return Number.isFinite(hours) && Number.isFinite(minutes) ? hours * 60 + minutes : 9 * 60;
 }
 
+/** Lodging for the night after day `index`; falls back to the trip's main area. */
+export function getNightLodging(trip: PlannerTrip, index: number): PlannerPoint | null {
+  return trip.days[index]?.lodging ?? trip.base;
+}
+
+/** Where a day starts and ends: home on the first and last day, else the night's lodging. */
+export function getDayEnds(trip: PlannerTrip, index: number): { start: PlannerPoint | null; end: PlannerPoint | null } {
+  const isFirst = index === 0;
+  const isLast = index === trip.days.length - 1;
+  const lastNight = getNightLodging(trip, Math.max(0, index - 1));
+  const start = isFirst ? trip.home ?? getNightLodging(trip, 0) : getNightLodging(trip, index - 1) ?? trip.home;
+  const end = isLast ? trip.home ?? lastNight : getNightLodging(trip, index) ?? trip.home;
+  return { start, end };
+}
+
+/** Every distinct lodging point in the trip, for the map. */
+export function getTripLodgings(trip: PlannerTrip): PlannerPoint[] {
+  const seen = new Map<string, PlannerPoint>();
+  trip.days.slice(0, -1).forEach((_, index) => {
+    const point = getNightLodging(trip, index);
+    if (point && !seen.has(point.name)) seen.set(point.name, point);
+  });
+  if (seen.size === 0 && trip.base) seen.set(trip.base.name, trip.base);
+  return [...seen.values()];
+}
+
 export function getDayDate(trip: PlannerTrip, index: number): Date {
   const [year, month, day] = trip.startDate.split("-").map(Number);
   return new Date(year, month - 1, day + index, 12);
@@ -95,10 +121,7 @@ export type DaySchedule = {
 
 export function getDaySchedule(trip: PlannerTrip, index: number, places: PlaceMap): DaySchedule {
   const day = trip.days[index];
-  const isFirst = index === 0;
-  const isLast = index === trip.days.length - 1;
-  const start = (isFirst ? trip.home : trip.base) ?? trip.base ?? trip.home;
-  const end = (isLast ? trip.home : trip.base) ?? trip.base ?? trip.home;
+  const { start, end } = getDayEnds(trip, index);
   const result: DaySchedule = {
     start, end, stops: [], finish: 0, km: 0, driveMinutes: 0, sunset: 0, warnings: [],
   };
@@ -266,8 +289,10 @@ export function arrangeTrip(trip: PlannerTrip, chosen: PlannerPlace[], places: P
   };
 
   const home = trip.home;
-  // Hearts cover the whole country; only nearby places belong in this trip.
-  pool = pool.filter((place) => getDistanceKm(base, place) < 90);
+  // Hearts cover the whole country; only places near one of the nights belong in this trip.
+  const lodgings = getTripLodgings(trip);
+  const anchors = lodgings.length > 0 ? lodgings : [base];
+  pool = pool.filter((place) => anchors.some((point) => getDistanceKm(point, place) < 90));
   if (home && days.length > 1) {
     const detour = (place: PlannerPlace) =>
       getDistanceKm(home, place) + getDistanceKm(place, base) - getDistanceKm(home, base);
@@ -282,9 +307,14 @@ export function arrangeTrip(trip: PlannerTrip, chosen: PlannerPlace[], places: P
   for (const index of [...order, ...[...days.keys()].filter((i) => !order.includes(i))]) {
     while (hasRoom(index) && pool.length > 0) {
       const first = places.get(days[index].stops[0]?.placeId ?? "");
+      // A day without stops starts near where the family sleeps that night.
+      const dayBase = getNightLodging(trip, Math.min(index, days.length - 2)) ?? base;
+      const near = pool.filter((place) => getDistanceKm(place, dayBase) < 45);
       const next = first
         ? pool.filter((place) => getDistanceKm(place, first) < 30).sort((a, b) => getDistanceKm(a, first) - getDistanceKm(b, first))[0]
-        : [...pool].sort((a, b) => angle(b) - angle(a))[0];
+        : dayBase === base
+          ? [...pool].sort((a, b) => angle(b) - angle(a))[0]
+          : [...near].sort((a, b) => getDistanceKm(a, dayBase) - getDistanceKm(b, dayBase))[0];
       if (!next) break;
       put(index, next);
     }

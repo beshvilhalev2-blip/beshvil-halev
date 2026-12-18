@@ -72,6 +72,7 @@ export async function decodeTrip(hash: string): Promise<SharedTrip | null> {
         ...day,
         departAt: /^\d{2}:\d{2}$/.test(text(item.departAt)) ? text(item.departAt) : day.departAt,
         rainPlan: text(item.rainPlan),
+        lodging: point(item.lodging),
         journal: text(item.journal),
         stops: list(item.stops).map((stop) => ({
           id: newId(),

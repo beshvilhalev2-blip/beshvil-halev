@@ -12,6 +12,7 @@ import {
   getDaySchedule,
   type PlaceMap,
 } from "@/lib/trip-planner/logic";
+import { LODGING_AREAS } from "@/lib/trip-planner/towns";
 import { updateTrip } from "@/lib/trip-planner/storage";
 import type { PlannerDay, PlannerPlace, PlannerStop, PlannerTrip } from "@/lib/trip-planner/types";
 
@@ -116,6 +117,31 @@ export default function DaysPanel({ trip, places, savedPlaces, onShowPlace }: Pr
                 ))}
               </ul>
             ) : null}
+
+            {index < trip.days.length - 1 ? (
+              <label className="mb-3 flex flex-wrap items-center gap-2 text-sm text-stone-700 dark:text-stone-300">
+                ישנים בלילה הזה ב
+                <select
+                  value={(day.lodging ?? trip.base)?.name ?? ""}
+                  onChange={(event) => {
+                    const options = trip.base ? [trip.base, ...LODGING_AREAS] : LODGING_AREAS;
+                    const picked = options.find((area) => area.name === event.target.value) ?? null;
+                    // Choosing the trip's main area clears the override, so editing the trip later still applies.
+                    updateDay(day.id, (current) => ({ ...current, lodging: picked && picked.name !== trip.base?.name ? picked : null }));
+                  }}
+                  className="min-h-11 rounded-xl border border-stone-300 bg-white px-2 dark:border-stone-600 dark:bg-stone-900"
+                >
+                  {trip.base ? null : <option value="">לבחור אזור</option>}
+                  {(trip.base && !LODGING_AREAS.some((area) => area.name === trip.base?.name) ? [trip.base, ...LODGING_AREAS] : LODGING_AREAS).map((area) => (
+                    <option key={area.name} value={area.name}>
+                      {area.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            ) : (
+              <p className="mb-3 text-sm text-stone-700 dark:text-stone-300">יום אחרון: חוזרים הביתה.</p>
+            )}
 
             <label className="mb-3 flex items-center gap-2 text-sm text-stone-700 dark:text-stone-300">
               יציאה {schedule.start ? `מ${schedule.start.name}` : ""}

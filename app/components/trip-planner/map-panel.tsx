@@ -5,7 +5,7 @@ import PlaceCard, { priceLabel } from "@/app/components/trip-planner/place-card"
 import PlannerMap, { type MapMarker, type MapRoute } from "@/app/components/trip-planner/planner-map";
 import { Button, cardClass, Field, inputClass, NumberInput } from "@/app/components/trip-planner/planner-ui";
 import { getDistanceKm } from "@/lib/geo";
-import { dayColor, estimateDrive, formatMinutes } from "@/lib/trip-planner/logic";
+import { dayColor, estimateDrive, formatMinutes, getDayEnds, getTripLodgings } from "@/lib/trip-planner/logic";
 import { createCustomPlace } from "@/lib/trip-planner/share";
 import { updatePlanner } from "@/lib/trip-planner/storage";
 import type { PlannerPlace, PlannerTrait, PlannerTrip } from "@/lib/trip-planner/types";
@@ -77,8 +77,7 @@ export default function MapPanel({ places, trip, savedIds, visited, selectedId, 
     return trip.days.flatMap((day, index) => {
       const stops = day.stops.flatMap((stop) => byId.get(stop.placeId) ?? []);
       if (stops.length === 0) return [];
-      const start = index === 0 ? (trip.home ?? trip.base) : trip.base;
-      const end = index === trip.days.length - 1 ? (trip.home ?? trip.base) : trip.base;
+      const { start, end } = getDayEnds(trip, index);
       return [{ color: dayColor(index), points: [...(start ? [start] : []), ...stops, ...(end ? [end] : [])] }];
     });
   }, [trip, places]);
@@ -136,7 +135,7 @@ export default function MapPanel({ places, trip, savedIds, visited, selectedId, 
           <PlannerMap
             markers={markers}
             routes={routes}
-            base={base}
+            lodgings={trip ? getTripLodgings(trip) : []}
             selectedId={selectedId}
             fitKey={activeRegion}
             onSelect={onSelect}
