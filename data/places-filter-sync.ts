@@ -70,6 +70,7 @@ export const placesFilterSyncBySlug: Record<string, PlacesFilterSyncEntry> = {
   "myynvt-gybtvn": { region: "מרכז", regionSlug: "center", excelName: "מעיינות גיבתון", tags: { water: false, viewpoint: true, camping: false, offroad: false, strollerAccessible: false, free: true } },
   "nahal-hashofet": { region: "צפון", regionSlug: "north", excelName: "נחל השופט", tags: { water: true, viewpoint: false, camping: false, offroad: false, strollerAccessible: true, free: true } },
   "nahal-sorek-estuary": { region: "מרכז", regionSlug: "center", excelName: "שפך נחל שורק", tags: { water: false, viewpoint: true, camping: false, offroad: false, strollerAccessible: "partial", free: true } },
+  "nahal-zipori": { region: "צפון", regionSlug: "north", excelName: "נחל ציפורי", tags: { water: "partial", viewpoint: false, camping: false, offroad: "partial", strollerAccessible: "partial", free: true } },
   "nchl-dn": { region: "צפון", regionSlug: "north", excelName: "שמורת תל דן", tags: { water: true, viewpoint: false, camping: false, offroad: false, strollerAccessible: "partial", free: false } },
   "nchl-dvd": { region: "דרום", regionSlug: "south", excelName: "נחל דוד", tags: { water: true, viewpoint: false, camping: false, offroad: false, strollerAccessible: "partial", free: false } },
   "nchl-hkybvtzym": { region: "צפון", regionSlug: "north", excelName: "נחל הקיבוצים", tags: { water: true, viewpoint: false, camping: true, offroad: false, strollerAccessible: "partial", free: true } },
@@ -115,13 +116,13 @@ export const placesFilterSyncBySlug: Record<string, PlacesFilterSyncEntry> = {
 };
 
 export const placesFilterAudit = {
-  "excelTotal": 100,
-  "siteTotal": 102,
-  "matched": 94,
-  "activeTrips": 93,
+  "excelTotal": 101,
+  "siteTotal": 103,
+  "matched": 95,
+  "activeTrips": 94,
   "hiddenUnmatchedSiteTrips": 9,
   "regionCounts": {
-    "north": 30,
+    "north": 31,
     "hasharon": 10,
     "center": 29,
     "jerusalem": 8,
@@ -129,14 +130,14 @@ export const placesFilterAudit = {
     "judea-samaria": 0
   },
   "filterCounts": {
-    "water": 44,
+    "water": 45,
     "viewpoint": 37,
     "camping": 16,
-    "offroad": 25,
-    "strollerAccessible": 68,
-    "free": 63
+    "offroad": 26,
+    "strollerAccessible": 69,
+    "free": 64
   },
-  "totalSynced": 95,
+  "totalSynced": 96,
   "missingFromExcel": [
     "מפל התנור",
     "פארק נחל נקרות - המקום שבו רפאל בחר לעשות את צעדיו הראשונים",
