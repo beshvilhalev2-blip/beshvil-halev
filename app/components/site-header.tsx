@@ -269,10 +269,10 @@ export default function SiteHeader() {
       }`}
     >
       <div ref={searchPanelRef}>
-      <div className="mx-auto flex max-w-[90rem] items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4 lg:gap-6">
+      <div className="mx-auto flex max-w-[90rem] items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4 lg:gap-6 xl:grid xl:grid-cols-[1fr_auto_1fr]">
         <Link
           href="/"
-          className={`shrink-0 whitespace-nowrap text-xl font-bold tracking-tight transition-colors ${
+          className={`shrink-0 whitespace-nowrap text-xl font-bold tracking-tight transition-colors xl:justify-self-start ${
             headerSolid
               ? "text-stone-900 dark:text-stone-50"
               : "text-white drop-shadow-[0_1px_14px_rgba(0,0,0,0.48)]"
