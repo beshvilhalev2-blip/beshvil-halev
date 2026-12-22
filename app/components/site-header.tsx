@@ -9,10 +9,10 @@ import { SocialLinksMobileList, SocialLinksRow } from "@/app/components/social-l
 const navItems = [
   { label: "ראשי", href: "/" },
   { label: "המלצות לטיולים", href: "/recommendations" },
-  { label: "מתכנן הטיולים", href: "/trip-planner" },
+  // Temporarily hidden: { label: "מתכנן הטיולים", href: "/trip-planner" },
   { label: "אזורים בארץ", href: "/regions" },
   { label: "4x4 למתחילים", href: "/offroad" },
-  { label: "מבשלים בשטח", href: "/cooking" },
+  // Temporarily hidden: { label: "מבשלים בשטח", href: "/cooking" },
   { label: "רשימת ציוד", href: "/gear" },
   { label: "אודות", href: "/about" },
   { label: "צור קשר", href: "/contact" },
