@@ -78,12 +78,10 @@ export default async function Home() {
 
         <HeartTrailMap />
 
-        <section aria-label="כלים לתכנון טיול משפחתי" className="mx-auto grid w-full max-w-6xl gap-4 px-4 py-8 sm:grid-cols-2 sm:px-6">
+        {/* Temporarily hidden: trip planner and outdoor cooking. Restore by removing this JSX comment.\n        <section aria-label="כלים לתכנון טיול משפחתי" className="mx-auto grid w-full max-w-6xl gap-4 px-4 py-8 sm:grid-cols-2 sm:px-6">
           <Link href="/trip-planner" className="rounded-3xl border border-emerald-900/15 bg-[#1f3b2d] p-6 text-white transition hover:bg-[#2c4d3c] sm:p-8"><h2 className="text-2xl font-bold">מתכנן הטיולים</h2><p className="mt-2 leading-relaxed text-white/85">מפה, מסלול לפי ימים, אוכל ותקציב במקום אחד.</p><span className="mt-5 inline-block rounded-xl bg-white px-4 py-2 font-semibold text-[#1f3b2d]">בנו את הטיול שלכם</span></Link>
           <Link href="/cooking" className="group overflow-hidden rounded-3xl border border-stone-200 bg-[#faf8f5] p-6 text-stone-900 transition hover:bg-white sm:p-8"><h2 className="text-2xl font-bold">מבשלים בשטח</h2><p className="mt-2 leading-relaxed text-stone-600">מתכונים לפיקניק, אוכל לדרך וטיפים לארוחות משפחתיות בטבע.</p><span className="mt-5 inline-block rounded-xl border border-stone-300 px-4 py-2 font-semibold group-hover:bg-stone-100">גלו מתכונים</span></Link>
-        </section>
-
-        <HomeGoldTips />
+        </section>\n        */}\n\n        <HomeGoldTips />
 
         <section
           className="relative px-4 pb-6 pt-2 sm:px-6 sm:pb-8"
