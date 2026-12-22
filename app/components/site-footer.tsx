@@ -21,8 +21,8 @@ const tripIdeaLinks = [
 
 const travelerToolLinks = [
   { label: "רשימות ציוד", href: "/gear" },
-  { label: "מבשלים בשטח", href: "/cooking" },
-  { label: "מתכנן הטיולים", href: "/trip-planner" },
+  // Temporarily hidden: { label: "מבשלים בשטח", href: "/cooking" },
+  // Temporarily hidden: { label: "מתכנן הטיולים", href: "/trip-planner" },
   { label: "טיפים של זהב בשביל הלב", href: "/#gold-tips" },
   { label: "שטח 4x4 למתחילים", href: "/offroad" },
 ] as const;
